@@ -1,6 +1,6 @@
 /**
  * The browser edition (GitHub Pages build) under Node: modules resolve like
- * `npm run build:static` (see vitest.config.ts), so these tests run the real route
+ * `npm run build:static` (see vitest.config.mts), so these tests run the real route
  * handlers, services and repositories against sql.js instead of better-sqlite3.
  */
 import { describe, expect, it, beforeAll } from "vitest";

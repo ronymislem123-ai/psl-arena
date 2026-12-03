@@ -200,7 +200,7 @@ entscheiden mit σ-Margen.
   `components/tournaments/tournament-wizard.tsx`, `lib/{battle-store,ideal-example,psl-report}.ts`,
   `lib/vision/{detect,image,quality,pipeline,render-face}.ts`, i18n EN/DE.
 * Server: `schemas.ts`, `services.ts`, `api/rubric`, `api/side-analyses`.
-* Forschung/Tests: `scripts/research/*`, `tests/research/*`, `vitest.research.config.ts`,
+* Forschung/Tests: `scripts/research/*`, `tests/research/*`, `vitest.research.config.mts`,
   `tests/unit/{pose,capture,measurement,corrections,reliability,ideal,properties}.test.ts`,
   `tests/e2e/ideal.spec.ts`, `tests/fixtures/repeatability/`.
 * Doku: `SYSTEM_AUDIT.md`, `RUBRIC.md`, `SCORING.md`, `RATIOS.md`, `PRIVACY.md`,

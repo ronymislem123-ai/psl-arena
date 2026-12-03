@@ -17,7 +17,7 @@
     "prepare-assets": "node scripts/prepare-assets.mjs",
     "postinstall": "node scripts/prepare-assets.mjs",
     "reset-password": "node scripts/reset-password.mjs",
-    "research": "vitest run -c vitest.research.config.ts"
+    "research": "vitest run -c vitest.research.config.mts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.6.0",
@@ -52,7 +52,7 @@
     "eslint-config-next": "16.4.5",
     "tailwindcss": "^4.3.4",
     "typescript": "^5.9.3",
-    "vitest": "^3.2.4"
+    "vitest": "^5.1.2"
   },
   "engines": {
     "node": ">=20.19"
